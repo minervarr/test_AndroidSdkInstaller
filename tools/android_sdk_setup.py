@@ -21,8 +21,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-# The core lives in the sibling repository src_AndroidSdkInstaller (or $SNI_SRC_DIR).
-_SRC = Path(os.environ.get('SNI_SRC_DIR') or Path(__file__).resolve().parents[2] / 'src_AndroidSdkInstaller')
+# The Python core is the reference implementation kept next to the tools (the essential C++ core is in src_AndroidSdkInstaller).
+_SRC = Path(os.environ.get("SNI_REF_DIR") or Path(__file__).resolve().parents[1] / "reference_python")
 sys.path.insert(0, str(_SRC))
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # installed package: core sits next to this file
 from android_sdk_core import (Archive, DEFAULT_BUILD_TOOLS, DEFAULT_PLATFORM, DownloadError, MARKERS, MAX_JAVA, MIN_JAVA, RECOMMENDED_JAVA,  # noqa: E402

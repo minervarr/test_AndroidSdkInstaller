@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- offline fixture, not Google data -->
+<ns2:repository xmlns:ns2="http://schemas.android.com/repository/android/common/02">
+  <remotePackage path="cmdline-tools;latest">
+    <display-name>cmdline-tools;latest &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>200</size><checksum type="sha1">aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</checksum><url>commandlinetools-linux-14742923_latest.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="cmdline-tools;19.0">
+    <display-name>cmdline-tools;19.0 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>190</size><checksum type="sha1">bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb</checksum><url>commandlinetools-linux-13114758_latest.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="cmdline-tools;20.0-rc1">
+    <display-name>cmdline-tools;20.0-rc1 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>190</size><checksum type="sha1">cccccccccccccccccccccccccccccccccccccccc</checksum><url>commandlinetools-linux-20-rc1.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="platform-tools">
+    <display-name>platform-tools &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>3000000</size><checksum type="sha1">dddddddddddddddddddddddddddddddddddddddd</checksum><url>platform-tools_r36.0.0-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="platform-tools">
+    <display-name>platform-tools &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>3100000</size><checksum type="sha1">eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee</checksum><url>platform-tools_r37.0.0-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="platforms;android-36">
+    <display-name>platforms;android-36 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>5000</size><checksum type="sha1">ffffffffffffffffffffffffffffffffffffffff</checksum><url>platform-36_r02.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="platforms;android-35">
+    <display-name>platforms;android-35 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>4000</size><checksum type="sha1">1111111111111111111111111111111111111111</checksum><url>platform-35_r02.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="platforms;android-37.0">
+    <display-name>platforms;android-37.0 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>4100</size><checksum type="sha1">2222222222222222222222222222222222222222</checksum><url>platform-37_r01.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="platforms;android-37-ext2">
+    <display-name>platforms;android-37-ext2 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>4100</size><checksum type="sha1">3333333333333333333333333333333333333333</checksum><url>platform-37ext.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="platforms;android-CinnamonBun">
+    <display-name>platforms;android-CinnamonBun &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>4100</size><checksum type="sha1">4444444444444444444444444444444444444444</checksum><url>platform-CB.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="platforms;android-36-beta1">
+    <display-name>platforms;android-36-beta1 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>10</size><checksum type="sha1">5555555555555555555555555555555555555555</checksum><url>platform-36-b1.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="build-tools;36.0.0">
+    <display-name>build-tools;36.0.0 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>6000</size><checksum type="sha1">6666666666666666666666666666666666666666</checksum><url>build-tools_r36-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="build-tools;35.0.1">
+    <display-name>build-tools;35.0.1 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>6000</size><checksum type="sha1">7777777777777777777777777777777777777777</checksum><url>build-tools_r35.0.1_linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="build-tools;36.1.0-rc1">
+    <display-name>build-tools;36.1.0-rc1 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>6000</size><checksum type="sha1">8888888888888888888888888888888888888888</checksum><url>build-tools_r36.1-rc1_linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="build-tools;9.0.0">
+    <display-name>build-tools;9.0.0 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>60</size><checksum type="sha1">9999999999999999999999999999999999999999</checksum><url>build-tools_r9-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="ndk;30.0.1">
+    <display-name>ndk;30.0.1 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>70</size><checksum type="sha1">aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</checksum><url>android-ndk-r30-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="ndk;30.0.2">
+    <display-name>ndk;30.0.2 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>70</size><checksum type="sha1">abababababababababababababababababababab</checksum><url>android-ndk-r30-beta3-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="ndk;29.0.14206865">
+    <display-name>ndk;29.0.14206865 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>70</size><checksum type="sha1">bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb</checksum><url>android-ndk-r29-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="ndk;27.3.13750724">
+    <display-name>ndk;27.3.13750724 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>70</size><checksum type="sha1">cccccccccccccccccccccccccccccccccccccccc</checksum><url>android-ndk-r27d-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="ndk;27.2.12479018">
+    <display-name>ndk;27.2.12479018 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>70</size><checksum type="sha1">cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd</checksum><url>android-ndk-r27c-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="ndk;27.2.12479018-arm">
+    <display-name>ndk;27.2.12479018-arm &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><host-arch>aarch64</host-arch><complete><size>70</size><checksum type="sha1">cececececececececececececececececececece</checksum><url>android-ndk-r27c-aarch-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="ndk;28.0.1">
+    <display-name>ndk;28.0.1 &amp; co</display-name>
+    <archives>
+      <archive><host-os>macosx</host-os><complete><size>70</size><checksum type="sha1">dddddddddddddddddddddddddddddddddddddddd</checksum><url>android-ndk-r28-mac.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="ndk;26.0.1" obsolete="true">
+    <display-name>ndk;26.0.1 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>70</size><checksum type="sha1">eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee</checksum><url>android-ndk-r26-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="ndk;25.0.1">
+    <display-name>ndk;25.0.1 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><complete><size>70</size><checksum type="sha256">ffffffffffffffffffffffffffffffffffffffff</checksum><url>android-ndk-r25-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="ndk;24.0.1">
+    <display-name>ndk;24.0.1 &amp; co</display-name>
+    <archives>
+      <archive><complete><size>70</size><checksum type="sha1">0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a</checksum><url>android-ndk-r24-linux.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="sources;android-36">
+    <display-name>sources;android-36 &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><host-arch>x64</host-arch><complete><size>1</size><checksum type="sha1">0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b</checksum><url>sources-36.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="emulator">
+    <display-name>emulator &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><host-arch>x64</host-arch><complete><size>1</size><checksum type="sha1">0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c</checksum><url>emulator-linux_x64-1.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="emulator;aarch">
+    <display-name>emulator;aarch &amp; co</display-name>
+    <archives>
+      <archive><host-os>linux</host-os><host-arch>aarch64</host-arch><complete><size>1</size><checksum type="sha1">0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d</checksum><url>emulator-linux_aarch64-1.zip</url></complete></archive>
+    </archives>
+  </remotePackage>
+  <remotePackage path="extras;nodata"><archives><archive><host-os>linux</host-os><complete><size>1</size><url>x.zip</url></complete></archive></archives></remotePackage>
+  <remotePackage path="extras;cdata"><archives><archive><host-os>linux</host-os><complete><size> 12 </size><checksum type="sha1"><![CDATA[ 0e0e0e ]]></checksum><url>cd&#97;ta.zip</url></complete></archive></archives></remotePackage>
+  <license id="x"/>
+</ns2:repository>
